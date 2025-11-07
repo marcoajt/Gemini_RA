@@ -1,0 +1,22 @@
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Ambientes
+.venv/
+venv/
+env*/
+env/
+*.env
+
+# Dados/modelos pesados (se NÃO for versionar)
+data/
+datasets/
+checkpoints/
+models/*.pt
+models/*.bin
+models/*.gguf
+EOF
